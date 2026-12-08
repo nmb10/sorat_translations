@@ -3,13 +3,13 @@ term,value,context,context value,level
 @author,Kazbek Biasti,,,
 acacia,акъадзи,,,simple
 acorn,гуркъо,,,normal
-agaric honey,мæнгæ опёнок,,,hard
+agaric honey,мæнгæ мудхуз зокъо,,,hard
 alder,фæруæ,,,normal
 alga,донгæрдæг,,,simple
 aloe,æносæг,,,normal
 althaea,гали сифæ,,,hard
 anemone,тикисиних,,,hard
-angelica,диагил,,,hard
+angelica,уасæн кæрдæг,,,hard
 apple,фæткъу,,,simple
 apple quince,биа,,,simple
 apple tree,фæткъубæласæ,,,normal
@@ -36,7 +36,7 @@ bermuda grass,астум,,,hard
 bindweed,фæлерæ,,,normal
 birch,бæрзæ,,,simple
 bird cherry,саууес,,,normal
-bittercress,сурепкæ,,,hard
+bittercress,гъæддаг болгæ,,,hard
 black elderberry,фæдæгъдæ,,,hard
 black pepper,бурцæ,,,normal
 blackberry,саунæмуг,,,normal
@@ -44,8 +44,7 @@ blackthorn,кокойнæ синдзæ,,,normal
 bladder-wort,цадгæрдæг,,,hard
 bluebell,дзæкъолон,,,hard
 blueberry,саунæмуг,,,normal
-boletus,боровик,,,normal
-bovista,парховкæ,,,hard
+bovista,ругзокъо,,,hard
 box tree,сенсерæ,,,simple
 briar,уæгъæли,,,simple
 brom grass,мæрхæг,,,hard
@@ -77,15 +76,15 @@ cherry,адгин бали,,,simple
 cherry-plum,æхсинцъæ,,,normal
 chervil,гæнгæли,,,hard
 chestnut,сабæлотæ,,,simple
-chickweed,звездчаткæ,,,hard
+chickweed,стъалухуз кæрдæг,,,hard
 chlorophytum,хлорофитум,,,hard
 chrysanthemum,хризантемæ,,,normal
-cinquefoil,лапчаткæ,,,hard
+cinquefoil,фондзсифæ,,,hard
 clot bur,къæндзæг,,,hard
 cloudberry,цъифдзасти лискъæф,,,hard
 clover,усес,,,normal
 club moss,робасгæрдæг,,,hard
-cocksfoot,ежа,,,hard
+cocksfoot,каркикъах,,,hard
 coconut,кокос,,,simple
 colclicum magnificent,мæнггъæдиндзæ,,,hard
 coltsfoot,хъумбула,,,normal
@@ -97,7 +96,7 @@ corn,нартихуар,,,simple
 corn cockle,сау къоппа,,,hard
 cornel,цумæ,,,simple
 cornflower,æрвдеденæг,,,normal
-cotton grass,пушицæ,,,hard
+cotton grass,пакъукæрдæг,,,hard
 cotton plant,бæмпæгдар,,,normal
 couch grass,æхснадгæрдæг,,,normal
 cow parsnip,зæнкæ,,,hard
@@ -112,11 +111,11 @@ dahlia,уæдæрттаг,,,hard
 dandelion,хъаппæ-хъуппæ,,,hard
 daphne,кудзи гага,,,hard
 datura,сæрзелæнгæнæг,,,normal
-dew plant,росианкæ,,,normal
+dew plant,æртæхкæрдæг,,,normal
 dock,тауæгтъафæ,,,normal
-dogwood,свидинæ,,,hard
+dogwood,куй цумæ,,,hard
 duckweed,малгæрдæг,,,normal
-egg-pod,кубышкæ,,,hard
+egg-pod,цади бордеденæг,,,hard
 elecampane,тоболахъ,,,hard
 elm,сибулдзæ,,,normal
 equisetum,назгæрдæг,,,normal
@@ -126,7 +125,7 @@ euonymus,дзæлвæ,,,hard
 feather grass,хæмици рехæ,,,normal
 fennel,фидхуасæ,,,simple
 fern,целгæрдæг,,,simple
-fescue grass,типчак,,,hard
+fescue grass,фуси хуасæ,,,hard
 field sowthistle,хæрæгсиндзæ,,,hard
 fig,легъон,,,normal
 flax,листæг гæнæ,,,normal
@@ -141,7 +140,7 @@ gentian,маст кæрдæг,,,hard
 geranium,соргæнæн,,,normal
 ginseng,хуасгæрдæг,,,hard
 gledichia,сæгъи сиуæ,,,hard
-globe-flower,купалницæ,,,hard
+globe-flower,къорийхуз деденæг,,,hard
 gooseberry,уæркъин,,,simple
 grape,сæнæфсерæ,,,simple
 grassy elderberry,уанцъили,,,hard
@@ -157,7 +156,7 @@ henbane,къосбун,,,hard
 herd’s grass,тикиси думæг,,,normal
 highlander alpine,сагалæг,,,hard
 holly,падуб,,,hard
-honey agaric,опёнок,,,hard
+honey agaric,мудхуз зокъо,,,hard
 honey-suckle,сæгъисифæ,,,normal
 hop,хумæллæг,,,normal
 hornbeam,фатгъæдæ,,,normal
@@ -166,7 +165,7 @@ iris,ирис,,,normal
 ivy,мæцкъор,,,normal
 jasmine,саггъæдæ,,,normal
 juniper,цихцили,,,normal
-labrador tea,бæгулник,,,normal
+labrador tea,фугæ,,,normal
 larch,сифнæзи,,,normal
 lemon,лимон,,,simple
 lentil,листæг хъæдорæ,,,normal
@@ -188,12 +187,12 @@ mallow,къерегæрдæг,,,hard
 maple,тæгæр,,,normal
 marigold,бархæттæ,,,hard
 marrow,кабачок,,,simple
-marsh marigold,калужницæ,,,hard
+marsh marigold,къосхуз деденæг,,,hard
 meadow geranium,хелаггæрдæг,,,hard
 meadow grass,æфсергæрдæг,,,normal
 meadowrue,хуасгæрдæг,,,hard
 medlar,могæ,,,normal
-melicot,донник,,,hard
+melicot,мудгæрдæг,,,hard
 melon,фиунасæ,,,simple
 milfoil,æрдзтъафуг,,,normal
 millet,магар,,,normal
@@ -212,7 +211,7 @@ nettle,пуруса,,,simple
 oak,толдзæ,,,simple
 oats,зæтхæ,,,normal
 oleander,олеандр,,,hard
-olive,маслинæ,,,normal
+olive,оливæ,,,normal
 onion,гъæдиндзæ,,,simple
 orange,апелсин,,,simple
 orange cap boletus,сурхкъоппа,,,normal
@@ -260,13 +259,13 @@ sage,ласуф,,,normal
 sagitaria,фатсифæ,,,hard
 satan’s mushroom,сайтани зокъо,,,normal
 saxaul,саксаул,,,hard
-saxifrage,камнеломкæ,,,hard
+saxifrage,къæдзæхи деденæг,,,hard
 scabies,къобалуг,,,hard
 sea-buckthorn,цагъана,,,normal
 sedge,дзалагæрдæг,,,normal
 seed,наппæ,,,simple
 shamrock,тауæгтъафæ,,,hard
-shrimp,строчок,,,hard
+shrimp,магъзхуз зокъо,,,hard
 silver fir,соцъи бæласæ,,,normal
 sloe,кокойнæ,,,normal
 smooth elm-tree,хъарман,,,normal
@@ -279,8 +278,8 @@ sphagnum,сфагнум,,,hard
 spruce,назу,,,simple
 spurge,æхсирæг,,,hard
 stone bramble,бæпъæни,,,hard
-stonecrop,очиток,,,hard
-stratiotes-lat,телорез,,,hard
+stonecrop,доргæрдæг,,,hard
+stratiotes-lat,дони æфсæддон,,,hard
 strawberry,галлискъæф,,,simple
 sugar beet,сæкæри къумбул,,,normal
 sugar cane,сæкæри хъæзæ,,,normal
@@ -288,7 +287,7 @@ summer-and-winter radish,болгæ,,,simple
 sunflower,сонхура,,,simple
 tamarisk,æхсигъæдæ,,,hard
 tangerine,мандарин,,,simple
-tansy,пижма,,,hard
+tansy,зæрин цæппæр,,,hard
 thistle,хæрæгсиндзæ,,,normal
 tomato,томат,,,simple
 touch-me-not,гъосицæг,,,hard
@@ -306,7 +305,7 @@ white boletus,уорс зокъо,,,normal
 wild leek,дабон,,,normal
 wild oats,згъæллагæ,,,normal
 willow,хæрес,,,simple
-woodruff,иасменник,,,hard
+woodruff,уйрунг деденæг,,,hard
 wormwood,мастгæрдæг,,,normal
 yew,заз,,,normal
 cowberry,мæтцку,,,normal
