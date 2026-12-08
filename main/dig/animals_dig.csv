@@ -62,7 +62,7 @@ wood-grouse,хъургарк,,,normal
 loach,тъепа,,,normal
 tadpole,утъир,,,hard
 pigeon,бæлæу,,,simple
-copper-butterfly,æрвонхцъæх гæбæло,,,hard
+copper-butterfly,æрвонхцъæх гæлæбо,,,hard
 redstart,боркъæдзелæ цъеу,,,hard
 ermine,сибийраг æрвгæ,,,hard
 rook,цъах,,,normal
@@ -114,19 +114,19 @@ cockatoo,устур тотий,,,normal
 squid,калмар,,,normal
 flounder,камбæлæ,,,normal
 canary,канари цъеу,,,normal
-buzzard,сарыч,,,hard
+buzzard,мистхуар уарий,,,hard
 white cabbage butterfly,къабусгахуар,,,hard
 black widow,каракурт,,,normal
 crucian,карас,,,normal
 carp,карп,,,normal
-red ramshorn snail,катушкæ,,,normal
+red ramshorn snail,сурх гъонцъир,,,normal
 spotted nutcracker,сибийраг халон,,,hard
 kangaroo,кенгуру,,,simple
 whale,гайа,,,simple
 crossbill,дзиуаркъæбот,,,normal
 acarid,гæбу,,,normal
 bug tell-tale,гъæдисистæ-салдат,,,normal
-chough,клушицæ,,,hard
+chough,сурхкъæбот халон,,,hard
 cobra,кобрæ,,,normal
 red-footed falcon,сурхкъах уарий,,,hard
 mare,æфсæ,,,hard
@@ -147,7 +147,7 @@ cat,тикис,,,simple
 fur seal,денгизи тикис,,,normal
 crab,краб,,,simple
 small tortoiseshell,хæмпæли гæлæбо,,,hard
-giildenstadt’s redstart,сурхгубун горихвосткæ,,,hard
+giildenstadt’s redstart,уорсбазур сурхкъæдзелæ,,,hard
 forest caterpillar hunter,æсмаггæнагæ хъæбуза,,,hard
 shrimp,денгизи мудзгур,,,normal
 merlin arctic falcon,лацин,,,normal
@@ -202,10 +202,10 @@ anteater,мулдзугхуар,,,simple
 fly,биндзæ,,,simple
 fly-catcher,биндзхуар,,,normal
 mouse,мистæ,,,simple
-mink,норкæ,,,normal
+mink,донцъух,,,normal
 rhinoceros,сиукъафий,,,normal
 monkey,маймули,,,simple
-common ruffe,хумæтæги ёрш,,,hard
+common ruffe,хумæтæги содзийнæ кæсалгæ,,,hard
 gadfly,галбиндзæ,,,hard
 sheep,фус,,,simple
 ruddy shelduck,сурх бабуз,,,hard
@@ -220,17 +220,17 @@ octopus,æсткъахуг,,,normal
 peacock,мæлгъæ,,,normal
 panda,пандæ,,,normal
 spider,хæлаур,,,simple
-common shelduck,пеганкæ,,,hard
+common shelduck,гъолон бабуз,,,hard
 pelican,пеликан,,,normal
-marbled polecat,перевязкæ,,,hard
+marbled polecat,гъолон тæхсæл,,,hard
 quail,уæрццæ,,,normal
-margaritana,перловицæ,,,hard
+margaritana,донгъонцъир,,,hard
 polar fox,цæгатаг робас,,,hard
-zygaenidae,пестрянкæ,,,hard
+zygaenidae,гъолон гæлæбо,,,hard
 cock,уасæнгæ,,,simple
 penguin,пингвин,,,simple
 python,питон,,,hard
-pika,пищухæ,,,hard
+pika,къубургъос,,,hard
 bloodsucker,гъонцъир,,,hard
 phiclides podalirius,подалири,,,hard
 arvicolinae,хуми мистæ,,,normal
@@ -239,8 +239,8 @@ parrot,тотий,,,simple
 piglet,хъибил,,,simple
 limnaeidae pond-snails,цадонтæ,,,hard
 puma,пумæ,,,normal
-snow bunting,пуночкæ,,,hard
-kestrel,пустелгæ,,,hard
+snow bunting,мети цъеу,,,hard
+kestrel,минкъий уарий,,,hard
 bee,мудибиндзæ,,,simple
 crawfish,мудзбур,,,hard
 pink starling,рохснæгхуз саумæлгъæ,,,hard
@@ -255,8 +255,8 @@ cricket,цъæрцъæрагæ,,,hard
 glowworm,æрттевæг хъæндел,,,hard
 pig,ху,,,simple
 northern deer,цæгаттаг саг,,,hard
-stellate sturgeon,севрюгæ,,,hard
-herring,селд,,,hard
+stellate sturgeon,даргъфий кæфгæсалгæ,,,hard
+herring,балкæсалгæ,,,hard
 chamois,сикъе,,,normal
 titmouse,дзубулдар,,,normal
 scalare,скаляри,,,hard
@@ -265,7 +265,7 @@ starling,саумæлгъæ,,,normal
 scorpion,къæдздумæг,,,normal
 skunk,скунс,,,normal
 horsefly,хъæрæубиндзæ,,,hard
-slug,æнæхъозгъæ моллюск,,,hard
+slug,æнæхъозгъæ гъонцъир,,,hard
 elephant,пил,,,simple
 bullfinch,сурхбун,,,hard
 dog,куй,,,simple
@@ -301,7 +301,7 @@ eft,тритон,,,hard
 wagtail,борхъæстæ дзубулдар,,,hard
 toucan,тукан,,,hard
 capra,дзæбодур,,,simple
-jerboa,гæпгæнæг мистæ,,,normal
+jerboa,гæпгæнагæ мистæ,,,normal
 seal,денгизи куй,,,normal
 grig,донхелагæ,,,normal
 anaconda,æлвасхелагæ,,,normal
@@ -326,7 +326,7 @@ gull,кæсалгдзау,,,hard
 worm,золкъæ,,,simple
 tortoise,уæртгун хæпсæ,,,simple
 lapwing,уигæнæг цъеу,,,hard
-jackal,цæгалан,,,normal
+jackal,гъæддаг куй,,,normal
 bumblebee,гъæддаг мудибиндзæ,,,normal
 puppy,къæбис,,,simple
 gloydius,уæртсæр хелагæ,,,hard
