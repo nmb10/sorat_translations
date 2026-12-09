@@ -5,14 +5,14 @@ term,value,context,context value,level,meaning
 arch,æрдуназгъунст,,,simple,"Дуари кенæ колдуари сæрбæл æрдунхуз арæзт"
 building,азгъунст,,,simple,"Фарс æма сæр кæмæн ес, уæхæн амаддзаг, зæгъæн, хæдзарæ кенæ скъола"
 house,хæдзарæ,,,simple,"Адæм кæми цæрунцæ, еци амаддзаг"
-wall,фарс,,,simple,"A vertical structure that divides or encloses a space/Вертикальная конструкция, разделяющая или ограждающая пространство"
-roof,сæр,,,simple,"The structure that covers the top of a building/Конструкция, покрывающая верх здания"
-floor,астæрд,,,simple,"The surface of a room that you walk on/Поверхность комнаты, по которой ходят"
-storey,уæладзуг,,,normal,One level of a building/Один уровень здания
-foundation,бундор,,,normal,"The solid base under a building that supports it/Прочное основание под зданием, которое его поддерживает"
-column,цæгиндзæ,,,normal,"A tall vertical post that supports part of a building/Высокая вертикальная опора, поддерживающая часть здания"
-beam,æрхæ,,,normal,"A long thick piece of wood or metal that supports a roof or floor/Длинный толстый кусок дерева или металла, поддерживающий крышу или пол"
-dome,æрдунæг,,,normal,A round roof shaped like half of a ball/Круглая крыша в форме половины шара
+wall,фарс,,,simple,"Бунат ци дех кæнуй кенæ ци æхгæнуй, уæхæн æмурдуг арæзт"
+roof,сæр,,,simple,"Азгъунсти (бæстихайи) сæр ци æмбæрзуй, уæхæн арæзт."
+floor,астæрд,,,simple,"Уати бунæй ци уæлцъарæ ес, цæбæл цæунцæ ейе"
+storey,уæладзуг,,,normal,Азгъунсти еу æмвæзнадæ
+foundation,бундор,,,normal,"Азгъунсти федар бун"
+column,цæгиндзæ,,,normal,"Бæрзонд æмурдуг æнцойнæ, азгъунсти еу хай ци даруй"
+beam,æрхæ,,,normal,"Уæлиндзæ кенæ астæрд ци даруй, уæхæн даргъ бæзгин гъæдæ кенæ æзгъæр"
+dome,æрдунæг,,,normal,Гъоли æрдæги хузæн тумбул уæлиндзæ
 tower,мæсуг,,,simple,A tall narrow building or part of a building/Высокое узкое здание или часть здания
 bridge,хед,,,simple,"A structure built over a river, road or valley so people can cross it/Сооружение над рекой, дорогой или долиной для перехода через них"
 door,дуар,,,simple,"A movable panel used to open and close an entrance/Подвижная панель, которой открывают и закрывают вход"
