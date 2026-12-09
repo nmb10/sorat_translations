@@ -2,9 +2,9 @@ term,value,context,context value,level,meaning
 @topic,Арæзтадæ,,,,
 @author,Biasti Kazbek,,,,
 @author.local,Биасти Георги фурт Хъазибег,,,,
-arch,æрдуназгъунст,,,simple,"A curved structure over an opening, such as a door or a bridge/Изогнутое сооружение над проёмом, например над дверью или мостом"
-building,азгъунст,,,simple,"A structure with walls and a roof, such as a house or a school/Сооружение со стенами и крышей, например дом или школа"
-house,хæдзарæ,,,simple,"A building where people live/Здание, в котором живут люди"
+arch,æрдуназгъунст,,,simple,"Дуари кенæ колдуари сæрбæл æрдунхуз арæзт"
+building,азгъунст,,,simple,"Фарс æма сæр кæмæн ес, уæхæн амаддзаг, зæгъæн, хæдзарæ кенæ скъола"
+house,хæдзарæ,,,simple,"Адæм кæми цæрунцæ, еци амаддзаг"
 wall,фарс,,,simple,"A vertical structure that divides or encloses a space/Вертикальная конструкция, разделяющая или ограждающая пространство"
 roof,сæр,,,simple,"The structure that covers the top of a building/Конструкция, покрывающая верх здания"
 floor,астæрд,,,simple,"The surface of a room that you walk on/Поверхность комнаты, по которой ходят"
