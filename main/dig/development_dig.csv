@@ -13,7 +13,7 @@ foundation,бундор,,,normal,"Азгъунсти федар бун"
 column,цæгиндзæ,,,normal,"Бæрзонд æмурдуг æнцойнæ, азгъунсти еу хай ци даруй"
 beam,æрхæ,,,normal,"Уæлиндзæ кенæ астæрд ци даруй, уæхæн даргъ бæзгин гъæдæ кенæ æзгъæр"
 dome,æрдунæг,,,normal,Гъоли æрдæги хузæн тумбул уæлиндзæ
-tower,мæсуг,,,simple,A tall narrow building or part of a building/Высокое узкое здание или часть здания
+tower,мæсуг,,,simple,"Бæрзонд, нарæг азгъунст кенæ азгъунсти еу хай."
 bridge,хед,,,simple,"Дони, нади кенæ дæлвæзи сæрмæ бахезунæн арæзт."
 door,дуар,,,simple,"Бацæуæн цæмæй байгон кæнунцæ æма бахгæнунцæ, уæхæн æзмæлгæ фæйнæг."
 window,къæразæ,,,simple,"Фарси цъасæ рохс æма уæлдæф медæмæ ци уадзуй."
@@ -25,9 +25,9 @@ brick,агори,,,simple,"Азгъунст цæмæй амайунцæ, суг�
 stone,дор,,,simple,Хъæбæр æма æнæгъæнæ къæдзæхи хъуæл азгъунст амайунмæ
 cement,цемент,,,normal,"FIXME: A grey powder mixed with water and sand to bind building materials/Серый порошок, который смешивают с водой и песком для связывания строительных материалов"
 concrete,бетон,,,normal,"Цементæй, æзменсæй, дортæй æма донæй конд хъæбæр амайæн æрмæг"
-mortar,лæхудзæ,,,hard,A mixture of cement or lime with sand and water used to join bricks or stones/Смесь цемента или извести с песком и водой для соединения кирпичей или камней
+mortar,лæхудзæ,,,hard,"Цемент кенæ къирæ æзменсæ æма дони хæццæ æзмæнст хæлæмулæ. Агоритæ кенæ дортæ кæрæдзе хæццæ бабæттунмæ."
 plaster,исарст,,,normal,"A paste that is spread on walls and ceilings and becomes hard when dry/Паста, которую наносят на стены и потолки и которая твердеет при высыхании"
-timber,гъæдæрмæг,,,normal,"Wood prepared for use in building/Древесина, подготовленная для строительства"
+timber,гъæдæрмæг,,,normal,"Азгъунст амайунæн рацæттæгонд гъæдæ."
 board,фæйнæг,,,simple,A long thin flat piece of wood/Длинный тонкий плоский кусок дерева
 tile,гъосин,,,normal,A thin piece of baked clay or other material used to cover roofs/Тонкая пластина из обожжённой глины или другого материала для покрытия крыш
 glass,авгæ,,,simple,"A hard transparent material used in windows/Твёрдый прозрачный материал, используемый в окнах"
