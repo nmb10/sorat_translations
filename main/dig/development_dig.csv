@@ -14,17 +14,17 @@ column,цæгиндзæ,,,normal,"Бæрзонд æмурдуг æнцойнæ, 
 beam,æрхæ,,,normal,"Уæлиндзæ кенæ астæрд ци даруй, уæхæн даргъ бæзгин гъæдæ кенæ æзгъæр"
 dome,æрдунæг,,,normal,Гъоли æрдæги хузæн тумбул уæлиндзæ
 tower,мæсуг,,,simple,A tall narrow building or part of a building/Высокое узкое здание или часть здания
-bridge,хед,,,simple,"A structure built over a river, road or valley so people can cross it/Сооружение над рекой, дорогой или долиной для перехода через них"
-door,дуар,,,simple,"A movable panel used to open and close an entrance/Подвижная панель, которой открывают и закрывают вход"
-window,къæразæ,,,simple,"An opening in a wall that lets in light and air/Проём в стене, пропускающий свет и воздух"
-stairs,асийнæ,,,simple,"A set of steps leading from one level to another/Ряд ступеней, ведущих с одного уровня на другой"
-chimney,тохона,,,normal,"A vertical pipe that carries smoke out of a building/Вертикальная труба, выводящая дым из здания"
-fence,гæрæн,,,simple,A barrier that surrounds an area of land/Ограждение вокруг участка земли
-gate,колдуар,,,simple,A door in a fence or wall/Дверь в заборе или стене
-brick,агори,,,simple,A hard block of baked clay used for building/Твёрдый блок из обожжённой глины для строительства
-stone,дор,,,simple,A hard solid piece of rock used for building/Твёрдый цельный кусок камня для строительства
-cement,цемент,,,normal,"A grey powder mixed with water and sand to bind building materials/Серый порошок, который смешивают с водой и песком для связывания строительных материалов"
-concrete,бетон,,,normal,"A hard building material made of cement, sand, stones and water/Твёрдый строительный материал из цемента, песка, камней и воды"
+bridge,хед,,,simple,"Дони, нади кенæ дæлвæзи сæрмæ бахезунæн арæзт."
+door,дуар,,,simple,"Бацæуæн цæмæй байгон кæнунцæ æма бахгæнунцæ, уæхæн æзмæлгæ фæйнæг."
+window,къæразæ,,,simple,"Фарси цъасæ рохс æма уæлдæф медæмæ ци уадзуй."
+stairs,асийнæ,,,simple,"Еу уæладзугæй иннемæ хезæг къæпхæнти рæнгъæ"
+chimney,тохона,,,normal,"Азгъунстæй хъуæцæ æндæмæ ци хæссуй, уæхæн æмурдуг хæтæл"
+fence,гæрæн,,,simple,"Зæнхи гæппæли алливарс ци æхгæнуй, уæхæн арæзт"
+gate,колдуар,,,simple,Горени кенæ фарси арæзт урух дуар
+brick,агори,,,simple,"Азгъунст цæмæй амайунцæ, сугъд сикъитæй конд хъæбæр хъуæл"
+stone,дор,,,simple,Бæстихæйттæ амайунæн ци гъæуй,Хъæбæр æма æнæгъæнæ къæдзæхи хъуæл азгъунст амайунмæ
+cement,цемент,,,normal,"FIXME: A grey powder mixed with water and sand to bind building materials/Серый порошок, который смешивают с водой и песком для связывания строительных материалов"
+concrete,бетон,,,normal,"Цементæй, æзменсæй, дортæй æма донæй конд хъæбæр амайæн æрмæг"
 mortar,лæхудзæ,,,hard,A mixture of cement or lime with sand and water used to join bricks or stones/Смесь цемента или извести с песком и водой для соединения кирпичей или камней
 plaster,исарст,,,normal,"A paste that is spread on walls and ceilings and becomes hard when dry/Паста, которую наносят на стены и потолки и которая твердеет при высыхании"
 timber,гъæдæрмæг,,,normal,"Wood prepared for use in building/Древесина, подготовленная для строительства"
