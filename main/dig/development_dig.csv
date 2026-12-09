@@ -48,8 +48,8 @@ square,фæзнæ,,,simple,"An open public area in a town surrounded by building
 village,гъæу,,,simple,A small group of houses in the countryside/Небольшая группа домов в сельской местности
 town,сахар,,,simple,"A place with many houses and other buildings where people live and work/Место с множеством домов и других зданий, где люди живут и работают"
 district,уойлат,,,normal,An area of a town or country/Часть города или страны
-water supply,донвæд,,,hard,"A system of pipes that brings water to buildings/Система труб, подающая воду в здания"
-sewer,донфæндаг,,,hard,"An underground pipe or system that carries away waste water/Подземная труба или система, отводящая сточные воды"
-well,цъай,,,normal,"A deep hole in the ground from which water is taken/Глубокая яма в земле, из которой берут воду"
-tunnel,тонел,,,normal,"A passage built under the ground or through a mountain/Проход, проложенный под землёй или сквозь гору"
-dam,колгонд,,,normal,"A wall built across a river to hold back water/Стена поперёк реки, сдерживающая воду"
+water supply,донвæд,,,hard,"Азгъунститæмæ дон ци хæссуй, хæтæлтæй конд арæзт."
+sewer,донфæндаг,,,hard,"Зæнхи буни амад хæтæл кенæ арæзтадæ, цъумур дон æндæмæ ци хæссуй."
+well,цъай,,,normal,"Дон кæцæй есунцæ, зæнхи медæгæ арф уæрмæ"
+tunnel,тонел,,,normal,"Зæнхи буни кенæ хонхи хурфи арæзт над."
+dam,колгонд,,,normal,"Дон бауорамунæн цæугæдони цæхгæрмæ амад фарс"
