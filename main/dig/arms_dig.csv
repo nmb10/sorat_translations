@@ -1,14 +1,14 @@
 term,value,context,context value,level,meaning
 @topic,Arms,,,,
-@author,Kazbek Biasti,,,,
-shot,сабантъи,,,hard,"Small lead pellets fired from a shotgun/Мелкие свинцовые шарики, которыми стреляют из дробовика"
-wound,æрхæн,,,,"An injury where the skin is cut or broken/Повреждение, при котором кожа порезана или разорвана"
-helmet,æсхъæрходæ,,,,"A hard hat that protects the head/Твёрдый головной убор, защищающий голову"
-bow,æндурæ,,,,"A curved piece of wood with a string, used for shooting arrows/Изогнутая деревянная палка с тетивой для стрельбы стрелами"
-saber,æхсаргард,,,,A heavy sword with a curved blade/Тяжёлый меч с изогнутым клинком
-sword,целхъ,,,,A weapon with a long metal blade and a handle/Оружие с длинным металлическим клинком и рукоятью
-spear,арцæ,,,,A weapon with a long pole and a sharp point/Оружие с длинным древком и острым наконечником
-pike,арист,,,,A weapon with a very long pole and a pointed metal head/Оружие с очень длинным древком и острым металлическим наконечником
+@author,Biasti Georgi furt Qazibeg,,,,
+shot,сабантъи,,,hard,"Топпæй цæмæй æхсунцæ, издийи конд листæг гъолтæ."
+wound,æрхæн,,,,"Цъарæ лухгонд кенæ скъуд ку фæууй, уæхæн сахъат."
+helmet,æзгъæрходæ,,,,"Сæр гъæуайгæнæг хъæбæр ходæ."
+bow,æндурæ,,,,"Фæттæ æхсунæн æд тæнæ таст гъæдин къуæцæл."
+saber,æхсаргард,,,,"Таст (хазгонд) комгин уæззау кард (фæринк)."
+sword,целхъ,,,,"Даргъ æзгъæр æвзаг (ком) æма фæххуæцæн кæмæн ес, уæхæн циргъаг."
+spear,арцæ,,,,"Даргъ гъæдæ æма циргъ фий кæмæн еc, уæхæн циргъаг (хотух)."
+pike,арист,,,,"Хъæбæр даргъ гъæдæ æма циргъ æзгъæр фий кæмæн ес, уæхæн циргъаг."
 axe,фæрæт,,,,"A tool with a heavy blade on a long handle, used for chopping wood/Инструмент с тяжёлым лезвием на длинной рукояти для рубки дров"
 pistol,дамбаца,,,,"A small gun held in one hand/Небольшое огнестрельное оружие, которое держат одной рукой"
 assault rifle,автомат,,,,"An automatic rifle that fires many bullets quickly/Автоматическая винтовка, быстро выпускающая много пуль"
