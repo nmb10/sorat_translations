@@ -63,17 +63,15 @@ handgun,гобедза,,,normal,"Еу къохæй ци дарунцæ, уæхæ
 helmet,така,,,normal,"Сæр гъæуайгæнæг хъæбæр ходæ."
 helmet,сæрзæнт,,,normal,"Сæр ергъæвæг хъæбæр ходæ."
 holster,къадира,,,hard,"Дамбаца хæссунæн гæрзин агъодæ."
-lance,арист,,,hard,A long spear used by soldiers on horseback/Длинное копьё конных воинов
-quiver,сайдахъ,,,hard,A case for carrying arrows/Футляр для ношения стрел
-rifle,хæтæл,,,normal,"A long gun fired from the shoulder/Длинное ружьё, из которого стреляют с плеча"
-saber,тесмел,,,hard,A heavy sword with a curved blade/Тяжёлый меч с изогнутым клинком
-saber,горда,,,normal,A heavy sword with a curved blade/Тяжёлый меч с изогнутым клинком
-shield,уарт,,,normal,"A large flat object held to protect the body from blows/Большой плоский предмет, который держат для защиты тела от ударов"
-squire,гæрзхæссæг,,,hard,"A young man who served a knight/Молодой человек, служивший рыцарю"
-knight,тонауæг,,,normal,"A brave warrior who fought on horseback/Храбрый воин, сражавшийся верхом на коне"
-shot,тъæу,,,normal,The firing of a gun/Выстрел из ружья
-shooting,нивист,,,normal,Firing a gun/Стрельба из ружья
-crossbow,арбалет,,,,"A weapon that shoots short arrows, with a bow fixed across a wooden stock/Оружие, стреляющее короткими стрелами, с луком, закреплённым поперёк деревянного ложа"
+lance,арист,,,hard,"Бæхгин хæстонти даргъ арцæ."
+quiver,сайдахъ,,,hard,"Фæттæ хæссунæн агъодæ."
+rifle,хæтæл,,,normal,"Усхъæй кæмæй æхсунцæ, уæхæн даргъ æхсæнгарз."
+saber,тесмел,,,hard,"Къæдзæ ком цæмæн ес, уæхæн уæззау кард."
+saber,горда,,,normal,"Къæдзæ коми хæццæ уæззау кард."
+squire,гæрзхæссæг,,,hard,"Хъайтарæн лæггадæ ка кодта, уæхæн æвзонг лæхъуæн."
+knight,тонауæг,,,normal,"Бæхбадтæй ка тох ка хуæцтæй, уæхæн сахъгурд хæстон."
+shot,тъæу,,,normal,"Топпи æхст"
+crossbow,арбалет,,,,"Цубур фæттæй ци’хсуй æма гъæдин къодахибæл ардæгæй бафедаргонд æндурæ цæмæн ес, уæхæн хуæцæнгарз."
 sling,дорæхсæн,,,,A strap used for throwing stones/Ремень для метания камней
 halberd,алебардæ,,,,A long pole weapon with an axe blade and a spike on top/Оружие на длинном древке с лезвием топора и острием наверху
 trident,æртидагъ угард,,,,A spear with three points/Копьё с тремя остриями
