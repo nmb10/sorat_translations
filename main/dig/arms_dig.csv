@@ -1,6 +1,6 @@
 term,value,context,context value,level,meaning
 @topic,Arms,,,,
-@author,Biasti Georgi furt Qazibeg,,,,
+@author,Biasti Georgi furt Kazibeg,,,,
 shot,сабантъи,,,hard,"Топпæй цæмæй æхсунцæ, издийи конд листæг гъолтæ."
 wound,æрхæн,,,hard,"Цъарæ лухгонд кенæ скъуд ку фæууй, уæхæн сахъат."
 helmet,æзгъæрходæ,,,hard,"Сæр гъæуайгæнæг хъæбæр ходæ."
@@ -70,27 +70,27 @@ saber,тесмел,,,hard,"Къæдзæ ком цæмæн ес, уæхæн уæ�
 saber,горда,,,normal,"Къæдзæ коми хæццæ уæззау кард."
 squire,гæрзхæссæг,,,hard,"Хъайтарæн лæггадæ ка кодта, уæхæн æвзонг лæхъуæн."
 knight,тонауæг,,,normal,"Бæхбадтæй ка тох ка хуæцтæй, уæхæн сахъгурд хæстон."
-shot,тъæу,,,normal,"Топпи æхст"
+shot,тъæу,,,normal,"Топпи æхст."
 crossbow,арбалет,,,,"Цубур фæттæй ци’хсуй æма гъæдин къодахибæл ардæгæй бафедаргонд æндурæ цæмæн ес, уæхæн хуæцæнгарз."
-sling,дорæхсæн,,,,A strap used for throwing stones/Ремень для метания камней
-halberd,алебардæ,,,,A long pole weapon with an axe blade and a spike on top/Оружие на длинном древке с лезвием топора и острием наверху
-trident,æртидагъ угард,,,,A spear with three points/Копьё с тремя остриями
-shashka,къæлца,,,,A Caucasian sabre with a slightly curved blade and no guard/Кавказская сабля со слегка изогнутым клинком без гарды
-chain mail,æзгъæрхæдонæ,,,,Armour made of small metal rings linked together/Доспех из маленьких сцепленных металлических колец
-breastplate,мæргъгæ,,,,"A piece of armour that covers the chest/Часть доспеха, закрывающая грудь"
-scabbard,кæрдбадзæ,,,,A cover for the blade of a sword or dagger/Чехол для клинка меча или кинжала
-hilt,гъæдæ,,,,The handle of a sword or dagger/Рукоять меча или кинжала
-blade,дзæккур,,,,The flat sharp cutting part of a knife or sword/Плоская острая режущая часть ножа или меча
-bowstring,æрдунбос,,,,The string of a bow/Тетива лука
-arrowhead,биринкъæ,,,,The pointed tip of an arrow/Острый наконечник стрелы
-trigger,æхснун æрдзæг,,,,"The small lever on a gun that you pull to fire it/Небольшой рычажок на оружии, на который нажимают для выстрела"
-gun barrel,хæтæл,,,,"The metal tube of a gun through which the bullet is fired/Металлическая трубка оружия, через которую вылетает пуля"
-rifle butt,топпигъæдæ,,,,"The wide back end of a rifle, held against the shoulder/Широкая задняя часть винтовки, которую упирают в плечо"
-bandolier,хъатара,,,,A belt worn over the shoulder with pockets for cartridges/Ремень через плечо с карманами для патронов
-gazyr,бæрцæ,,,,"A small case for a powder charge, sewn on the chest of a Circassian coat/Небольшой футляр для порохового заряда, нашитый на грудь черкески"
-powder horn,къæсмус,,,,A horn used to carry gunpowder/Рог для ношения пороха
-flintlock,ерæдзипп,,,,"An old gun fired by a spark from a flint/Старинное ружьё, стреляющее от искры кремня"
-bomb,бомбæ,,,,"A container filled with explosives, made to blow up/Ёмкость со взрывчаткой, предназначенная для взрыва"
-landmine,минæ,,,,"A bomb hidden in the ground that explodes when stepped on/Бомба, спрятанная в земле и взрывающаяся, когда на неё наступают"
-sniper rifle,дæрддзæвин топп,,,,A rifle with a telescopic sight for shooting from far away/Винтовка с оптическим прицелом для стрельбы издалека
-warship,тугъдон науæ,,,,"A ship armed for fighting at sea/Корабль, вооружённый для боя на море"
+sling,дорæхсæн,,,,"Дуртæ æхсунæн ройнаг."
+halberd,алебардæ,,,,"Даргъ фестонæбæл арæзт, фæрæти ком æма уæле циргъ фий цæмæн ес, уæхæн хуæцæнгарз."
+trident,æртидагъ угард,,,,"Æртæ финдзæ цæмæн ес, уæхæн арцæ."
+shashka,къæлца,,,,"Минкъий къæдзæ ком цæмæн ес, æнæ къохергъæвæн кавказаг кард."
+chain mail,æзгъæрхæдонæ,,,,"Кæрæдзибæл баст минкъий æфсæн цæгтæй арæзт хотухтæ."
+breastplate,мæргъгæ,,,,"Реу ци æмбæрзуй, хотухти уæхæн хай."
+scabbard,кæрдбадзæ,,,,"Карди кенæ хъæмайи комæн агъодæ."
+hilt,гъæдæ,,,,"Карди кенæ хъæмайи фестонæ."
+blade,дзæккур,,,,"Карди сæбæкк циргъ хай, цæмæй кæрдунцæ, еци."
+bowstring,æрдунбос,,,,"Æндурæйи тæг."
+arrowhead,биринкъæ,,,,"Фати циргъ фий."
+trigger,æхснун æрдзæг,,,,"Æхсунмæ цæбæл бахуæцунцæ, хуæцæнгарзбæл ци æй, уæхæн минкъий къæдзæ æвзаг."
+gun barrel,хæтæл,,,,"Топпи даргъ æзгъæр цъарæ, æхсти рæстæги нæмуг кæцæй ратæхуй, уæхæн."
+rifle butt,топпигъæдæ,,,,"Усхъæмæ ци банцойнæ кæнунцæ, топпи фæтæн фæстаг хай."
+bandolier,хъатара,,,,"Усхъæбæл ци дарунцæ, фæттæн дзиппитæ хæццæ ройнаг."
+gazyr,бæрцæ,,,,"Цохъайи реубæл минкъий агъодæ, топпихуасæй ефтигъд нæмугтæ дарæн."
+powder horn,къæсмус,,,,"Топпихуасæ дарунмæ сиуæ."
+flintlock,ерæдзипп,,,,"Æсхони цæхæрæй ци æхсуй, уæхæн рагон топп."
+bomb,бомбæ,,,,"Ихалæнхуасæй ’дзаг мигæнæн, фехæлунмæ арæзт ци æй, уæхæн."
+landmine,минæ,,,,"Зæнхи æмбæхст бомбæ, искæй къах ибæл ку бандзæвуй, уæд ка фехæлуй, уæхæн."
+sniper rifle,дæрддзæвин топп,,,,"Дардмæ æхсунæн цæстæнгæсæн кæсæнгин топп."
+warship,тугъдон науæ,,,,"Денгизи тох кæнунмæ хуæцæнгæрзтæй ефтигъд науæ."
