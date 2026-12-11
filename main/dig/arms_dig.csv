@@ -39,30 +39,30 @@ axe butt,фæрæтдзæгот,,,hard,"Фæрæти къумух фæстаг �
 mace,хъамуц,,,hard,"Иставдгонд къобосгин уæззау лæдзæг, хуæцæнгарзæн пайдагонд ци цæуй, уæхæн."
 cartridge,пъистол,,,normal,"Нæмуг æма топпихуасæ ци медæг ес, уæхæн æзгъæр хæтæлгонд."
 gunpowder,топпихуасæ,,,normal,"Топпитæ цæмæй пайда кæнунцæ, уæхæн ихæлæн ругæ."
-wad,къæбæл,,,normal,"Топпи хæтæли медæг топпихуасæ æма сабантъи сæ бунати ка даруй, уæхæн нихгæнæн (пъопка)."
+wad,къæбæл,,,normal,"Топпи хæтæли медæг топпихуасæ æма сабантъи сæ бунати ка даруй, уæхæн нихгæнæн (пъопкъа)."
 bulletproof vest,уартхæдонæ,,,normal,"Бауæр нæмгутæй ергъæвæг уæледарæс."
-bullet,нæмуг,,,simple,"A small metal object fired from a gun/Небольшой металлический предмет, которым стреляют из огнестрельного оружия"
-mortar,хъумбарæ,,,hard,"A short cannon that fires shells high into the air/Короткое орудие, стреляющее снарядами высоко вверх"
-cannonball,хъумбарæ,,,hard,"A heavy round ball fired from a cannon/Тяжёлый круглый шар, которым стреляют из пушки"
-bear spear,сагелæ,,,normal,A heavy spear used for hunting bears/Тяжёлое копьё для охоты на медведей
-quiver,садахъ,,,normal,A case for carrying arrows/Футляр для ношения стрел
-pole,гъелæ,,,hard,A long thin pole/Длинный тонкий шест
-baton,гъелæ,,,hard,"A short stick used as a weapon/Короткая палка, используемая как оружие"
-bat,дзабе,,,hard,"A thick wooden stick used as a weapon/Толстая деревянная палка, используемая как оружие"
-revolver,левор,,,normal,A pistol with a turning cylinder that holds several bullets/Пистолет с вращающимся барабаном на несколько патронов
-broad dagger,фанка,,,hard,A dagger with a broad blade/Кинжал с широким клинком
-mace,цæфкъобола,,,hard,"A heavy club with a thick end, used as a weapon/Тяжёлая дубина с утолщённым концом, используемая как оружие"
-cudgel,цæфкъобола,,,hard,A heavy wooden club/Тяжёлая деревянная дубина
-shot,ципхæ,,,hard,"Small lead pellets fired from a shotgun/Мелкие свинцовые шарики, которыми стреляют из дробовика"
-pistol,гобедза,,,normal,"A small gun held in one hand/Небольшое огнестрельное оружие, которое держат одной рукой"
-quiver,фатдонæ,,,simple,A case for carrying arrows/Футляр для ношения стрел
-armor,хотухтæ,,,normal,"Metal covering worn to protect the body in battle/Металлическое покрытие, которое носят для защиты тела в бою"
-bayonet,мудзура,,,normal,"A long knife fixed to the end of a rifle/Длинный нож, закреплённый на конце винтовки"
-bullet,нæмуг,,,simple,"A small metal object fired from a gun/Небольшой металлический предмет, которым стреляют из огнестрельного оружия"
-handgun,гобедза,,,normal,"A small gun held in one hand/Небольшое огнестрельное оружие, которое держат одной рукой"
-helmet,така,,,normal,"A hard hat that protects the head/Твёрдый головной убор, защищающий голову"
-helmet,сæрзæнт,,,normal,"A hard hat that protects the head/Твёрдый головной убор, защищающий голову"
-holster,къадира,,,hard,A leather case for carrying a pistol/Кожаный футляр для ношения пистолета
+bullet,нæмуг,,,simple,"Æхсæн хуæцæнгарзæй кæмæй æхсунцæ, уæхæн минкъий æзгъæр дзаума."
+mortar,хъумбарæ,,,hard,"Нæмугтæ бæрзонд хæрдмæ ка æхсуй, уæхæн цубур сармадзан."
+cannonball,хъумбарæ,,,hard,"Сармадзанæй цæмæй æхсунцæ, уæхæн уæззау хъазмуз."
+bear spear,сагелæ,,,normal,"Æрситæбæл цауæн кæнунмæ цæмæй пайда кæнунцæ, уæхæн уæззау арцæ."
+quiver,садахъ,,,normal,"Фæттæ хæссунмæ агъодæ."
+pole,гъелæ,,,hard,"Даргъ тæнæг хъойрагъ."
+baton,гъелæ,,,hard,"Хуæцæнгарзи бæсти цæмæй пайда кæнунцæ, уæхæн цубур къуæцæл."
+bat,дзабе,,,hard,"Хуæцæнгарзи бæсти кæмæй пайда кæнунцæ, уæхæн ставд гъæдин лæдзæг."
+revolver,левор,,,normal,"Цалдæр нæмуги кæми цæуй, уæхæн зелгæ гулдзуггин дамбаца."
+broad dagger,фанка,,,hard,"Фæтæн коми хæццæ хъæма."
+mace,цæфкъобола,,,hard,"Къубус кæрон цæмæн ес æма хуæцæнгарзи бæсти цæмæй пайда кæнунцæ, уæхæн уæззау бохъæн."
+cudgel,цæфкъобола,,,hard,"Уæззау гъæдин лæгурмæ."
+shot,ципхæ,,,hard,"Топпæй цæмæй æхсунцæ, уæхæн минкъий издин хъазмузтæ."
+pistol,гобедза,,,normal,"Еу къохæй ци дарунцæ, уæхæн минкъий топп."
+quiver,фатдонæ,,,simple,"Фæттæ хæссунæн агъодæ."
+armor,хотухтæ,,,normal,"Тохи бауæр ергъæвунмæ ци дарунцæ, уæхæн æзгъæр дарæс."
+bayonet,мудзура,,,normal,"Топпи кæронбæл бафедаргонд даргъ кард."
+bullet,нæмуг,,,simple,"Æхсæн хуæцæнгарзæй цæмæй æхсунцæ, уæхæн минкъий æзгъæр дзаума."
+handgun,гобедза,,,normal,"Еу къохæй ци дарунцæ, уæхæн минкъий æхсæн хуæцæнгарз."
+helmet,така,,,normal,"Сæр гъæуайгæнæг хъæбæр ходæ."
+helmet,сæрзæнт,,,normal,"Сæр ергъæвæг хъæбæр ходæ."
+holster,къадира,,,hard,"Дамбаца хæссунæн гæрзин агъодæ."
 lance,арист,,,hard,A long spear used by soldiers on horseback/Длинное копьё конных воинов
 quiver,сайдахъ,,,hard,A case for carrying arrows/Футляр для ношения стрел
 rifle,хæтæл,,,normal,"A long gun fired from the shoulder/Длинное ружьё, из которого стреляют с плеча"
