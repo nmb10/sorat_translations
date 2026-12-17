@@ -2,27 +2,28 @@ term,value,context,context value,level,meaning
 @topic,Адæймаг.Бауæр,,,,
 @author,Kazbek Biasti,,,,
 @author_local,Биасти Георги фурт Хъазибег,,,,
-abdomen,губун,,,simple,The part of the body between the chest and the hips/Часть тела между грудью и бёдрами
-ankle,фадигъолæ,,,hard,"The joint connecting the foot to the leg/Сустав, соединяющий стопу с ногой"
-arm,къох,,,simple,The upper limb from shoulder to hand/Верхняя конечность от плеча до кисти
-armpit,дæларм,,,normal,The hollow under the arm at the shoulder/Впадина под рукой у плеча
-back,фæсонтæ,,,simple,The rear surface of the body from neck to hips/Задняя поверхность тела от шеи до бёдер
-beard,закъе,,,normal,"Hair that grows on a man's chin and cheeks/Волосы, растущие на подбородке и щеках мужчины"
-big toe,хестæр æнгулдзæ,,,normal,"The largest toe, on the inner side of the foot/Самый большой палец ноги, с внутренней стороны стопы"
-brain,магъз,,,normal,"The organ inside the skull that controls thought and movement/Орган внутри черепа, управляющий мышлением и движением"
-buttocks,лæбæзтæ,,,simple,The two fleshy parts at the base of the back/Две мясистые части у основания спины
-calf,зæнгæ,,,normal,The back of the lower leg below the knee/Задняя часть голени ниже колена
-cheek,рос,,,simple,The side of the face below the eye/Часть лица под глазом сбоку
-chest,реу,,,simple,The front part of the body between the neck and the abdomen/Передняя часть тела между шеей и животом
-chin,роцъо,,,simple,The part of the face below the mouth/Часть лица ниже рта
-ear,гъос,,,simple,The organ used for hearing/Орган слуха
-elbow,рæмбуйнæ,,,simple,"The joint where the arm bends/Сустав, в котором сгибается рука"
-esophagus,сауæсхолæ,,,hard,"The tube that carries food from the throat to the stomach/Трубка, по которой пища проходит из горла в желудок"
-eyebrow,æрфуг,,,normal,The line of hair above the eye/Полоска волос над глазом
-eyelashes,цæстихауæ,,,normal,The short hairs edging the eyelids/Короткие волоски по краю век
-eyelid,тъæфалæ,,,normal,"The skin that covers the eye when closed/Кожа, закрывающая глаз, когда он закрыт"
-face,цæсгон,,,simple,The front part of the head/Передняя часть головы
-fingernail,них,,,simple,The hard covering on the tip of a finger/Твёрдое покрытие на кончике пальца
+abdomen,губун,,,simple,"Бауæри хай реу æма суйнити астæу."
+ankle,фадигъолæ,,,hard,"Дæлфад æма зæнгæ еугæнæг иуонг."
+arm,цонг,,,simple,"Уæллаг къабазæ усхъæй къохмæ."
+armpit,дæларм,,,normal,"Къурфæ цонги буни усхъæй рæбун."
+back,фæсонтæ,,,simple,"Бауæри фæстаг уæлцъар æфцæгæй суйнæмæ."
+beard,рехæ,,,normal,"Нæлгоймаги зекъæ æма уадæлтти ци зайуй, еци гъунтæ."
+chin,зекъæ,,,normal,"Цæсгони дæллаг хай, дæлбили буни."
+big toe,хестæр æнгулдзæ,,,normal,"Дæлфади медæггаг фарси тæккæ устурдæр æнгулдзæ."
+brain,магъз,,,normal,"Хъаболи къобрай медæг иуонг, ка къохдареуæг кæнуй гъудидзийнадæ æма æзмæлдæн."
+buttocks,лæбæзтæ,,,simple,"Рагъи буни дууæ фидгун хайи."
+calf,зæнгæ,,,normal,"Зæнги фæстаг хай зонугæй бундæр."
+cheek,рос,,,simple,"Цæсгони хай цæсти буни фарсæрдигæй."
+chest,реу,,,simple,"Бауæри раззаг хай æфцæг æма губуни астæу."
+chin,роцъо,,,simple,"Цæсгони хай коми буни."
+ear,гъос,,,simple,"Игъосæн иуонг."
+elbow,рæмбуйнæ,,,simple,"Цонг кæми тасуй, еци иуонг."
+esophagus,сауæсхолæ,,,hard,"Хуæруйнаг хъурæй хъæстæмæ кæми цæуй, еци хæтæл."
+eyebrow,æрфуг,,,normal,"Цæсти уæле гъунти тæлмæ."
+eyelashes,цæстихауæ,,,normal,"Тъæфæлтти кæрæнтти цубур гъунтæ."
+eyelid,тъæфалæ,,,normal,"Цæстæ æхгæд ку фæууй, уæд æй ци’хгæнуй, еци цъарæ."
+face,цæсгон,,,simple,"Сæри раззаг хай."
+fingernail,них,,,simple,"Æнгулдзи кæрони хъæбæр цъарæ."
 forearm,базуг,,,normal,The part of the arm between the elbow and the wrist/Часть руки между локтем и запястьем
 forehead,тæрних,,,simple,The part of the face above the eyebrows/Часть лица над бровями
 hair,хелæ,,,simple,"The strands that grow from the skin, especially on the head/Нити, растущие из кожи, особенно на голове"
